@@ -8,8 +8,8 @@ We recommend reading the [main readme](https://github.com/Flutterwave/React-v3#r
 
 You can generate a payment modal to collect payments from your users using either as a component or a react hook, and optionally specify an action that would run when the payment modal is closed:
 
-1. [Using as a component](https://github.com/Flutterwave/React-v3/wiki/Collections#flutterwave-component)
-2. [Using as react hooks](https://github.com/Flutterwave/React-v3/wiki/Collections#hooks)
+1. [Using as a component](#flutterwave-component)
+2. [Using as react hooks](#hooks)
 
 Read more about the underlying infrastructure [here](https://developer.flutterwave.com/docs/collecting-payments/inline).
 
